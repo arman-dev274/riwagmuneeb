@@ -1,0 +1,13 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class contant extends Model
+{
+    protected $fillable = [
+    'text',
+    'location',
+    ];
+}
